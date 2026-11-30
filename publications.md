@@ -9,16 +9,17 @@ td, th {
    }
    </style>
 
+## Under review / Submitted
 
-## Under review / submitted
+**Kukulies**, J., Prein, A. F., Done, J., and Xue, L.: Does Precipitation Efficiency Influence Extreme Precipitation Scaling With Atmospheric Moisture? *Submitted to WCD*. [Access Pre-print](https://doi.org/10.5194/egusphere-2026-7438)
 
-Geerts, B.,  Afrifa F. O.T., Xue L., and **Kukulies**, J. (2026): Cold-season Embedded/emergent Convection in Frontal Systems and Its Impact on Orographic Precipitation. Part 2: Characteristics over the Interior Northwestern United States. *Submitted to JAS*
+Geerts, B.,  Afrifa F. O.T., Xue L., and **Kukulies**, J. (2026): Cold-season Embedded/emergent Convection in Frontal Systems and Its Impact on Orographic Precipitation. Part 2: Characteristics over the Interior Northwestern United States. *Submitted to JAS*. [Access Pre-print](https://essopenarchive.org/doi/full/10.22541/essoar.15012702/v1)
 
-Geerts, B.,  Afrifa F. O.T., Xue L., and **Kukulies**, J. (2026): Cold-season Embedded/emergent Convection in Frontal Systems and Its Impact on Orographic Precipitation: Part 1: Detection Algorithm. *Submitted to JAS*
+Geerts, B.,  Afrifa F. O.T., Xue L., and **Kukulies**, J. (2026): Cold-season Embedded/emergent Convection in Frontal Systems and Its Impact on Orographic Precipitation: Part 1: Detection Algorithm. *Submitted to JAS*. [Access Pre-print](https://essopenarchive.org/doi/full/10.22541/essoar.15012691/v1)
 
 Gao, Z., Li, L., Plant, R. S., Muetzelfeldt, M. R., **Kukulies**, J. and Jiang, X. (2026): Orographic Modulation of Low-Level Flow Promotes the Rapid Intensification of Short-Duration Extreme Rainfall Downstream of the Eastern Tibetan Plateau. *Submitted to Monthly Weather Review*. 
 
-Zhang, Z., He ,C., Liu, C., Jiang, Y., Burney, J., Done, J., **Kukulies**, J., Dougherty, E., Xue, L., and Di, L. (2026). Asymmetric risks of severe convective storms to US Agriculture. *Submitted to Nature Sustainability*. 
+Zhang, Z., He ,C., Liu, C., Jiang, Y., Burney, J., Done, J., **Kukulies**, J., Dougherty, E., Xue, L., and Di, L. (2026). Asymmetric risks of severe convective storms to US Agriculture. *Submitted to Nature Sustainability*. [Access Pre-print](https://www.researchgate.net/publication/418403435_Asymmetric_risks_of_severe_convective_storms_to_US_Agriculture)
 
 ## Peer-reviewed (chronologically backwards) 
 
